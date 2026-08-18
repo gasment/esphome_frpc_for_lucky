@@ -1,0 +1,2 @@
+# esphome_frpc_for_lucky
+一个针对lucky内置frps开发的esp32 frpc实现，带web可实时设置连接参数
